@@ -1,0 +1,9 @@
+How to add your Project into GitHub :-
+1-Create a folder of the project your want to make in the GitHub
+2-git init
+3-git add .
+4-git commit -am " " //write something in the space bar of your choice
+5-git remote add origin https://github.com/yourname/hotel-booking.com   //paste the link provided when u made the project repo in GitHub
+6-git push origin master
+
+//Project on the GitHub is now uploaded.
